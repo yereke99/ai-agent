@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Ноутбук",
+    "price": 50000,
+    "category": "Электроника",
+    "in_stock": true
+  },
+  {
+    "id": 2,
+    "name": "Смартфон",
+    "price": 30000,
+    "category": "Электроника",
+    "in_stock": true
+  },
+  {
+    "id": 3,
+    "name": "Наушники",
+    "price": 5000,
+    "category": "Электроника",
+    "in_stock": false
+  },
+  {
+    "id": 4,
+    "name": "Клавиатура",
+    "price": 3000,
+    "category": "Электроника",
+    "in_stock": true
+  }
+]
